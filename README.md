@@ -6,11 +6,12 @@ In this repo we will have a look at various topics related to {Title}.
 
 Please work in pairs through all the notebooks in this particular order:
 
-1. [Notebook template](1_Notebook_template.ipynb)
+1. [Spam Classifier](1_Spam_Classifier.ipynb)
+2. [Zero Shot Learning](1_Spam_Zero_Shot.ipynb)
 
 
-Keep in mind, you succeed better as a team. There are NO stupid questions! If you already feel comfortable with the concepts, you might even learn more from teaching them!
-
+In the first notebook you will do basic text processing and train a model to classify spam.
+In the second notebook you will use a pretrained network from the Transformers library and do Zero Shot Learning to predict spam.
 
 ## Testing
 
