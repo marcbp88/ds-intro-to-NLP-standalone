@@ -9,4 +9,5 @@ sklearn==0.0
 pytest==6.2.2
 testbook==0.2.6
 nltk==3.5
-transformers==4.4.1
+tensorflow==2.4.1
+transformers==4.4.2
