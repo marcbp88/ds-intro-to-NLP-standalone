@@ -1,6 +1,6 @@
-# Title
+# Intro to NLP
 
-In this repo we will have a look at various topics related to {Title}.
+In this repo we will have a look at various topics related to NLP.
 
 ### The way to success:
 
