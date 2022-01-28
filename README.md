@@ -25,19 +25,30 @@ pytest test/test_1_Notebook_template.py # this runs only tests for first noteboo
 In case you are wondering if your code is right or not, you can use the tests to see if your code returns the correct outputs.
 
 
-### Environment
-
-Same procedure as last time...
-
-Use the requirements file in this repo to create a new environment.
+## Environment
+Make sure you have the latest version of macOS (currently Monterey) installed.
+Also make sure that xcode is installed and updated: 
 
 ```BASH
-make setup 
+xcode-select --install
+```
 
-#or 
+Then we can go on to install hdf5:
 
-pyenv local 3.8.5
+```BASH
+ brew install hdf5
+```
+With the system setup like that, we can go and create our environment and install tensorflow
+
+```BASH
+pyenv local 3.9.4
 python -m venv .venv
-pip install --upgrade pip
+source .venv/bin/activate
+export HDF5_DIR=/opt/homebrew/Cellar/hdf5/1.12.1
+
+pip install -U pip
+pip install --no-binary=h5py h5py
+pip install tensorflow-macos
+pip install tensorflow-metal
 pip install -r requirements.txt
 ```

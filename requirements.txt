@@ -10,5 +10,4 @@ sklearn
 pytest
 testbook
 nltk
-tensorflow
 transformers
