@@ -11,6 +11,6 @@ def test_func_sum_any(tb):
     assert func_sum(3,5) == 8
 
 @testbook('1_Notebook_template.ipynb', execute=True)
-def test_function_f(tb):
-    function_f = tb.ref('function_f')
-    assert function_f(2) == 5
+def test_func_f(tb):
+    func_f = tb.ref('func_f')
+    assert func_f(2) == 5
