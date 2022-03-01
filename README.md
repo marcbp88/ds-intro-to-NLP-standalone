@@ -29,6 +29,14 @@ In case you are wondering if your code is right or not, you can use the tests to
 
 ## Environment
 
+In some cases it is necessary to install the Rust compiler for the transformers library.
+
+```BASH
+brew install rustup
+rustup-init
+```
+Than press ```1```for the standard installation.
+
 Then we can go on to install hdf5:
 
 ```BASH
@@ -40,7 +48,7 @@ With the system setup like that, we can go and create our environment and instal
 pyenv local 3.9.4
 python -m venv .venv
 source .venv/bin/activate
-export HDF5_DIR=/opt/homebrew/Cellar/hdf5/1.12.1
+export HDF5_DIR=/opt/homebrew/Cellar/hdf5/1.13.0
 
 pip install -U pip
 pip install --no-binary=h5py h5py
