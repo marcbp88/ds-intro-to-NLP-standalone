@@ -14,18 +14,6 @@ Please work in pairs through all the notebooks in this particular order:
 In the first notebook you will do basic text processing and train a model to classify spam.
 In the second notebook you will use a pretrained network from the Transformers library and do Zero Shot Learning to predict spam.
 
-## Testing
-
-There is also a [template notebook](1_Notebook_template.ipynb), which shows how you can do pytests. These tests work as long as you use the signature we provided. The tests that are performed against this notebook can be found in the [test folder](test/test_1_Notebook_template.py).
-
-How to run the tests:
-```bash
-pytest # this will run all the tests
-pytest test/test_1_Notebook_template.py # this runs only tests for first notebook
-```
-
-In case you are wondering if your code is right or not, you can use the tests to see if your code returns the correct outputs.
-
 
 ## Environment
 
