@@ -8,11 +8,15 @@ Please work in pairs through all the notebooks in this particular order:
 
 1. [Spam Classifier](1_Spam_Classifier.ipynb)
 2. [Zero Shot Learning](2_Spam_Zero_Shot.ipynb)
-3. [Optional](3_Optional.ipynb)
+3. [Transformer Pipeline Models](3_Transformers_Zero_Shot_Pipeline.ipynb)
+4. [Create Embeddings](4_create_embeddings.ipynb)
+5. [Optional](5_Optional.ipynb)
 
 
-In the first notebook you will do basic text processing and train a model to classify spam.
-In the second notebook you will use a pretrained network from the Transformers library and do Zero Shot Learning to predict spam.
+- In the first notebook you will do basic text processing and train a model to classify spam.
+- In the second notebook you will use a pretrained network from the Transformers library and do Zero Shot Learning to predict spam.
+- In the third notebook you will see the different models which can be used for different tasks.
+- In the fourth notebook you will see how the embeddings are created for a neural network model.
 
 
 ## Environment
@@ -23,7 +27,7 @@ In some cases it is necessary to install the Rust compiler for the transformers 
 brew install rustup
 rustup-init
 ```
-Than press ```1```for the standard installation.
+Than press ```1``` for the standard installation.
 
 Then we can go on to install hdf5:
 
