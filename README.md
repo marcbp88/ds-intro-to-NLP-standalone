@@ -37,7 +37,7 @@ Then we can go on to install hdf5:
 With the system setup like that, we can go and create our environment and install tensorflow
 
 ```BASH
-pyenv local 3.11.8
+pyenv local 3.11.3
 python -m venv .venv
 source .venv/bin/activate
 export HDF5_DIR=/opt/homebrew/Cellar/hdf5/1.14.1
