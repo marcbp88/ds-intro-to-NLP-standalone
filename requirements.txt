@@ -10,7 +10,7 @@ tensorflow-macos==2.12.0
 tensorflow-metal==1.0.1
 keras==2.12.0
 transformers==4.30.2
-protobuf==3.20.1
+protobuf==4.23.3
 nltk==3.8.1
 sentencepiece==0.1.99
 ipywidgets==8.0.6
