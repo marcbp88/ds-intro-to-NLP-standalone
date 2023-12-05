@@ -25,7 +25,7 @@ Please make sure you have forked the repo and set up a new virtual environment.
 
 The added [requirements file](requirements.txt) contains all libraries and dependencies we need to execute the NLP notebooks.
 
-*Note:* 
+**`Note:`**
 
 - If there are errors during environment setup, try removing the versions from the failing packages in the requirements file. M1 shizzle.
 - In some cases it is necessary to install the **Rust** compiler for the transformers library.
