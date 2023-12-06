@@ -74,7 +74,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
 - `Step_1:` Install **rustup**  by following :
   
   1. Visit the official Rust website: https://www.rust-lang.org/tools/install.
-  2. Download and run the rustup-init.exe installer.
+  2. Download and run the `rustup-init.exe` installer.
   3. Follow the on-screen instructions and choose the default options for a standard installation.
   4. Then press ```1``` for the standard installation.
  
