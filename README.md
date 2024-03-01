@@ -1,3 +1,5 @@
+[![Shipping files](https://github.com/neuefische/ds-intro-to-NLP/actions/workflows/workflow-06.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-intro-to-NLP/actions/workflows/workflow-06.yml)
+
 # Intro to NLP
 
 In this repo we will have a look at various topics related to NLP.
