@@ -36,7 +36,6 @@ jobs:
         shell: bash
         run: |
             curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-
             sudo apt update
             sudo apt install libhdf5-dev
             rustc --version
@@ -81,11 +80,6 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-
-      - name: Setup Chocolatey
-        uses: crazy-max/ghaction-chocolatey@v3
-        with:
-          args: -h
         
       - name: install Rustup and HDF5 
         shell: bash
