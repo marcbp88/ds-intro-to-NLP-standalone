@@ -93,9 +93,6 @@ jobs:
             .\rustup-init.exe -y
             $env:PATH += ";$HOME\.cargo\bin"
             rustc --version
-            [dependencies]
-            hdf5 = "0.5"
-            cargo build
 
       - name: Create import_libraries_test.py from Notebooks 
         shell: bash   
