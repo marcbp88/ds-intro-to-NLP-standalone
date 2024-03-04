@@ -142,7 +142,7 @@ jobs:
             rustup-init -y
             rustup --version
             brew install hdf5
-            h5cc -show         
+            h5cc --version         
 
       - name: Create import_libraries_test.py from Notebooks 
         run: |    
@@ -192,7 +192,8 @@ jobs:
             rustup-init -y
             rustup --version
             brew install hdf5
-            h5cc -show
+            h5cc --version
+
    
         
       - name: Create import_libraries_test.py from Notebooks 
