@@ -139,7 +139,7 @@ jobs:
         run: |
             brew update
             brew install rustup
-            rustup-init
+            rustup-init -y
             rustup --version
             brew install hdf5
             h5cc -show         
@@ -189,7 +189,7 @@ jobs:
         run: |
             brew update
             brew install rustup
-            rustup-init
+            rustup-init -y
             rustup --version
             brew install hdf5
             h5cc -show
