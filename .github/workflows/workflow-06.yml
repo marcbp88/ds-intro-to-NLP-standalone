@@ -83,7 +83,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
         
       - name: install Rustup and HDF5 
-        shell: bash
+        # shell: bash
         run: |
             echo "To install Rustup visit this website"
             echo "https://www.rust-lang.org/"
