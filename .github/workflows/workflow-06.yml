@@ -89,7 +89,8 @@ jobs:
             echo "https://www.rust-lang.org/"
             echo "To install HDF5 visit this website"
             echo "https://www.hdfgroup.org/downloads/hdf5/"
-
+            choco upgrade chocolatey
+            choco install hdf5
 
       - name: Create import_libraries_test.py from Notebooks 
         shell: bash   
