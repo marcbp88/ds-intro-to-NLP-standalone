@@ -90,7 +90,7 @@ jobs:
             echo "To install HDF5 visit this website"
             echo "https://www.hdfgroup.org/downloads/hdf5/"
             Invoke-WebRequest -Uri https://sh.rustup.rs -OutFile rustup-init.exe
-            ls -a
+            ls 
             .\rustup-init.exe -y
             $env:PATH += ";$HOME\.cargo\bin"
             rustc --version
