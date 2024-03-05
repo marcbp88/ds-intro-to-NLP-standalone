@@ -83,18 +83,13 @@ jobs:
           python-version: ${{ matrix.python-version }}
         
       - name: install Rustup and HDF5 
-        # shell: bash
+        shell: bash
         run: |
             echo "To install Rustup visit this website"
             echo "https://www.rust-lang.org/"
             echo "To install HDF5 visit this website"
             echo "https://www.hdfgroup.org/downloads/hdf5/"
-            Invoke-WebRequest -Uri https://sh.rustup.rs -OutFile rustup-init.exe
-            mkdir -p bin
-            mv rustup-init.exe bin/
-            .\bin\rustup-init.exe -y
-            $env:PATH += ";$HOME\.cargo\bin"
-            rustc --version
+
 
       - name: Create import_libraries_test.py from Notebooks 
         shell: bash   
@@ -198,7 +193,6 @@ jobs:
             rustup --version
             brew install hdf5
             h5cc --version
-
    
         
       - name: Create import_libraries_test.py from Notebooks 
