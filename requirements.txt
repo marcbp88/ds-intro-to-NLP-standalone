@@ -11,6 +11,7 @@ nltk==3.8.1
 sentencepiece==0.1.99
 ipywidgets==8.0.6
 testbook==0.4.2
-transformers==4.30.2
-tensorflow
+transformers==4.38.2
+tensorflow==2.15.0
+keras==2.15.0
 tensorflow-hub
