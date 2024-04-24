@@ -68,7 +68,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     python -m venv .venv
     source .venv/bin/activate
     pip install --upgrade pip
-    pip install -r requirements.txt
+    pip install -r requirements_M1.txt
     ```
     
 ### **`WindowsOS`** type the following commands :
