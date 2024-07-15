@@ -9,7 +9,7 @@ statsmodels==0.14.2
 jupyterlab==4.2.3
 pydot==2.0.0
 nltk==3.8.1
-sentencepiece==0.1.99
 transformers==4.38.2
+sentencepiece==0.1.99
 ipywidgets==8.0.6
 testbook==0.4.2
