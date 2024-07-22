@@ -93,7 +93,11 @@ jobs:
             echo "https://www.rust-lang.org/"
             echo "To install HDF5 visit this website"
             echo "https://www.hdfgroup.org/downloads/hdf5/"
-
+            git clone https://github.com/microsoft/vcpkg.git
+            cd vcpkg
+            .\bootstrap-vcpkg.bat
+            .\vcpkg integrate install
+            vcpkg install hdf5
 
       - name: Create import_libraries_test.py from Notebooks 
         shell: bash   
