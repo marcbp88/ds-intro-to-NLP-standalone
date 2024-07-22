@@ -95,9 +95,13 @@ jobs:
             echo "https://www.hdfgroup.org/downloads/hdf5/"
             git clone https://github.com/microsoft/vcpkg.git
             cd vcpkg
+            echo "cd vcpkg Done"
             .\bootstrap-vcpkg.bat
+            echo ".\bootstrap-vcpkg.bat Done"
             .\vcpkg integrate install
+            echo ".\vcpkg integrate install Done"
             vcpkg install hdf5
+            echo " vcpkg install hdf5 Done"
 
       - name: Create import_libraries_test.py from Notebooks 
         shell: bash   
