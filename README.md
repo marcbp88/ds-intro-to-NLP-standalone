@@ -125,8 +125,3 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     pip install -r requirements.txt
     ```
 
-    **`Note:`**
-    If you encounter an error when trying to run `pip install --upgrade pip`, try using the following command:
-    ```Bash
-    python.exe -m pip install --upgrade pip
-    ```
