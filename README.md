@@ -46,7 +46,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
 
     ```BASH
     brew install rustup
-    rustup-init
+    rustup-init -y
     ```
     Then press ```1``` for the standard installation.
     
