@@ -65,7 +65,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
 
   > NOTE: for macOS with **silicon** chips (other than intel)
     ```BASH
-    pyenv local 3.11.3
+    pyenv local 3.12.7
     python -m venv .venv
     source .venv/bin/activate
     pip install --upgrade pip
@@ -73,7 +73,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     ```
   > NOTE: for macOS with **intel** chips
   ```BASH
-    pyenv local 3.11.3
+    pyenv local 3.12.7
     python -m venv .venv
     source .venv/bin/activate
     pip install --upgrade pip
@@ -108,7 +108,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
    For `PowerShell` CLI :
 
     ```PowerShell
-    pyenv local 3.11.3
+    pyenv local 3.12.7
     python -m venv .venv
     .venv\Scripts\Activate.ps1
     python -m pip install --upgrade pip
@@ -118,7 +118,7 @@ The added [requirements file](requirements.txt) contains all libraries and depen
     For `Git-bash` CLI :
   
     ```BASH
-    pyenv local 3.11.3
+    pyenv local 3.12.7
     python -m venv .venv
     source .venv/Scripts/activate
     python -m pip install --upgrade pip
